@@ -1,0 +1,5 @@
+markdown
+pygments
+PyQt6
+PyQt6-WebEngine
+beautifulsoup4

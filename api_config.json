@@ -1,0 +1,14 @@
+{
+  "blacklist": [],
+  "response_timeout": 30,
+  "test_count": 3,
+  "retry_count": 2,
+  "consecutive_failures": 5,
+  "blacklist_duration": 60,
+  "polling_interval": 300,
+  "max_polling_count": 10,
+  "polling_strategy": "随机选择",
+  "load_balance": true,
+  "health_check": true,
+  "health_check_interval": 600
+}
