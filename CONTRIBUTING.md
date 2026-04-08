@@ -96,6 +96,6 @@
 
 - GitHub Issues：用于报告问题和提出建议
 - GitHub Discussions：用于讨论项目相关的话题
-- Email：contact@markdownviewer.com
+- Email：redmoonk@qq.com
 
 感谢您的贡献！
